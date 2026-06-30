@@ -106,17 +106,3 @@ Two separate regression models were built:
 This project demonstrates how raw, messy real-world data can be cleaned, explored, and turned into actionable insights and predictive models. While price could be predicted with high accuracy using simple features, delivery time prediction highlighted the limitations of linear models on complex, real-world logistics data — opening the door for future improvement using more advanced models and additional features (like distance, weather, or order volume).
 
 ---
-
-## 🚀 Future Improvements
-
-- Try advanced models (Random Forest, XGBoost, Gradient Boosting) to improve delivery time prediction accuracy
-- Add more features such as distance, restaurant category, and time of day
-- Perform hyperparameter tuning and cross-validation
-- Deploy the price prediction model as a simple web app
-
----
-
-## 👤 Author
-
-**Vaibhav Pattanshetti**
-🔗 [GitHub Profile](https://github.com/VaibhavPattanshetti)
